@@ -1,460 +1,460 @@
 {
-  "date": "20261217",
-  "benchmark_chg": 3.8,
+  "date": "20261218",
+  "benchmark_chg": 0.44,
   "layers": [
-    {
-      "layer_id": "power_thermal",
-      "label": "⚡ 電源/氣冷",
-      "cake_layer": 3,
-      "avg_change": 7.65,
-      "avg_vol_ratio": 0.95,
-      "best_ticker": "光寶科",
-      "best_pct": 9.77,
-      "worst_ticker": "建準",
-      "worst_pct": 4.7,
-      "top_stocks": [
-        {
-          "ticker": "2301.TW",
-          "display_name": "光寶科",
-          "change_pct": 9.77
-        },
-        {
-          "ticker": "3017.TW",
-          "display_name": "奇鋐",
-          "change_pct": 9.32
-        },
-        {
-          "ticker": "3044.TW",
-          "display_name": "健策",
-          "change_pct": 7.88
-        }
-      ],
-      "buzz_total": 11,
-      "buzz_top": "光寶科"
-    },
-    {
-      "layer_id": "passive_components",
-      "label": "🔩 被動元件",
-      "cake_layer": 3,
-      "avg_change": 6.14,
-      "avg_vol_ratio": 1.2,
-      "best_ticker": "華新科",
-      "best_pct": 9.82,
-      "worst_ticker": "聚鼎",
-      "worst_pct": 4.1,
-      "top_stocks": [
-        {
-          "ticker": "2492.TW",
-          "display_name": "華新科",
-          "change_pct": 9.82
-        },
-        {
-          "ticker": "2478.TW",
-          "display_name": "大毅",
-          "change_pct": 6.58
-        },
-        {
-          "ticker": "2375.TW",
-          "display_name": "智寶",
-          "change_pct": 5.91
-        }
-      ],
-      "buzz_total": 18,
-      "buzz_top": "聚鼎"
-    },
     {
       "layer_id": "robotics",
       "label": "🦾 機器人/自動化",
       "cake_layer": 4,
-      "avg_change": 6.06,
-      "avg_vol_ratio": 1.04,
-      "best_ticker": "上銀",
-      "best_pct": 9.95,
-      "worst_ticker": "研華",
-      "worst_pct": 2.77,
+      "avg_change": 5.3,
+      "avg_vol_ratio": 2.1,
+      "best_ticker": "研華",
+      "best_pct": 9.92,
+      "worst_ticker": "盟立",
+      "worst_pct": -2.45,
       "top_stocks": [
         {
-          "ticker": "2049.TW",
-          "display_name": "上銀",
-          "change_pct": 9.95
+          "ticker": "2395.TW",
+          "display_name": "研華",
+          "change_pct": 9.92
         },
         {
           "ticker": "1597.TW",
           "display_name": "直得",
-          "change_pct": 9.95
+          "change_pct": 9.91
         },
         {
-          "ticker": "1504.TW",
-          "display_name": "東元",
-          "change_pct": 3.99
+          "ticker": "2049.TW",
+          "display_name": "上銀",
+          "change_pct": 8.58
         }
       ],
-      "buzz_total": 9,
+      "buzz_total": 14,
       "buzz_top": "直得"
+    },
+    {
+      "layer_id": "ai_server",
+      "label": "🖥️ AI伺服器/ODM",
+      "cake_layer": 2,
+      "avg_change": 2.95,
+      "avg_vol_ratio": 2.6,
+      "best_ticker": "廣達",
+      "best_pct": 3.88,
+      "worst_ticker": "緯穎",
+      "worst_pct": 2.24,
+      "top_stocks": [
+        {
+          "ticker": "2382.TW",
+          "display_name": "廣達",
+          "change_pct": 3.88
+        },
+        {
+          "ticker": "3231.TW",
+          "display_name": "緯創",
+          "change_pct": 3.12
+        },
+        {
+          "ticker": "2317.TW",
+          "display_name": "鴻海",
+          "change_pct": 3.01
+        }
+      ],
+      "buzz_total": 19,
+      "buzz_top": "鴻海"
+    },
+    {
+      "layer_id": "heavy_elec",
+      "label": "🏭 重電/電網",
+      "cake_layer": 3,
+      "avg_change": 2.19,
+      "avg_vol_ratio": 2.37,
+      "best_ticker": "華城",
+      "best_pct": 5.65,
+      "worst_ticker": "大同",
+      "worst_pct": 0.8,
+      "top_stocks": [
+        {
+          "ticker": "1519.TW",
+          "display_name": "華城",
+          "change_pct": 5.65
+        },
+        {
+          "ticker": "1503.TW",
+          "display_name": "士電",
+          "change_pct": 1.52
+        },
+        {
+          "ticker": "1514.TW",
+          "display_name": "亞力",
+          "change_pct": 1.49
+        }
+      ],
+      "buzz_total": 26,
+      "buzz_top": "大同"
+    },
+    {
+      "layer_id": "satellite",
+      "label": "🛰️ 衛星通訊",
+      "cake_layer": 4,
+      "avg_change": 1.08,
+      "avg_vol_ratio": 1.79,
+      "best_ticker": "建漢",
+      "best_pct": 2.62,
+      "worst_ticker": "台揚",
+      "worst_pct": -1.87,
+      "top_stocks": [
+        {
+          "ticker": "3062.TW",
+          "display_name": "建漢",
+          "change_pct": 2.62
+        },
+        {
+          "ticker": "3596.TW",
+          "display_name": "智易",
+          "change_pct": 2.61
+        },
+        {
+          "ticker": "3045.TW",
+          "display_name": "台灣大",
+          "change_pct": 1.18
+        }
+      ],
+      "buzz_total": 8,
+      "buzz_top": "建漢"
+    },
+    {
+      "layer_id": "aipc",
+      "label": "💻 AIPC/消費電子",
+      "cake_layer": 4,
+      "avg_change": 0.98,
+      "avg_vol_ratio": 1.45,
+      "best_ticker": "微星",
+      "best_pct": 2.4,
+      "worst_ticker": "技嘉",
+      "worst_pct": -0.42,
+      "top_stocks": [
+        {
+          "ticker": "2377.TW",
+          "display_name": "微星",
+          "change_pct": 2.4
+        },
+        {
+          "ticker": "4938.TW",
+          "display_name": "和碩",
+          "change_pct": 1.35
+        },
+        {
+          "ticker": "2357.TW",
+          "display_name": "華碩",
+          "change_pct": 1.19
+        }
+      ],
+      "buzz_total": 36,
+      "buzz_top": "微星"
+    },
+    {
+      "layer_id": "optical",
+      "label": "💡 高速光模組",
+      "cake_layer": 3,
+      "avg_change": 0.7,
+      "avg_vol_ratio": 1.87,
+      "best_ticker": "精材",
+      "best_pct": 5.38,
+      "worst_ticker": "聯鈞",
+      "worst_pct": -2.25,
+      "top_stocks": [
+        {
+          "ticker": "6243.TW",
+          "display_name": "精材",
+          "change_pct": 5.38
+        },
+        {
+          "ticker": "6177.TW",
+          "display_name": "台灣精銳",
+          "change_pct": 1.61
+        },
+        {
+          "ticker": "3030.TW",
+          "display_name": "科佳",
+          "change_pct": 0.47
+        }
+      ],
+      "buzz_total": 21,
+      "buzz_top": "台灣精銳"
+    },
+    {
+      "layer_id": "chip_foundry",
+      "label": "🏭 晶片/代工",
+      "cake_layer": 1,
+      "avg_change": 0.5,
+      "avg_vol_ratio": 1.3,
+      "best_ticker": "世芯",
+      "best_pct": 2.34,
+      "worst_ticker": "創意",
+      "worst_pct": -1.96,
+      "top_stocks": [
+        {
+          "ticker": "3661.TW",
+          "display_name": "世芯",
+          "change_pct": 2.34
+        },
+        {
+          "ticker": "2330.TW",
+          "display_name": "台積電",
+          "change_pct": 1.67
+        },
+        {
+          "ticker": "2454.TW",
+          "display_name": "聯發科",
+          "change_pct": 0.55
+        }
+      ],
+      "buzz_total": 24,
+      "buzz_top": "台積電"
     },
     {
       "layer_id": "liquid_cooling",
       "label": "💧 液冷散熱",
       "cake_layer": 3,
-      "avg_change": 5.98,
-      "avg_vol_ratio": 1.09,
-      "best_ticker": "健策精",
-      "best_pct": 9.99,
-      "worst_ticker": "超眾",
-      "worst_pct": 1.6,
+      "avg_change": -0.32,
+      "avg_vol_ratio": 1.02,
+      "best_ticker": "超眾",
+      "best_pct": 1.97,
+      "worst_ticker": "川湖",
+      "worst_pct": -2.17,
       "top_stocks": [
         {
-          "ticker": "3653.TW",
-          "display_name": "健策精",
-          "change_pct": 9.99
+          "ticker": "6230.TW",
+          "display_name": "超眾",
+          "change_pct": 1.97
         },
         {
           "ticker": "3043.TW",
           "display_name": "健鼎",
-          "change_pct": 6.62
+          "change_pct": 1.31
         },
         {
-          "ticker": "2059.TW",
-          "display_name": "川湖",
-          "change_pct": 6.02
+          "ticker": "3338.TW",
+          "display_name": "泰碩",
+          "change_pct": -1.28
         }
       ],
-      "buzz_total": 19,
+      "buzz_total": 9,
       "buzz_top": "健鼎"
+    },
+    {
+      "layer_id": "facility",
+      "label": "🏗️ 廠務工程",
+      "cake_layer": 2,
+      "avg_change": -0.5,
+      "avg_vol_ratio": 1.14,
+      "best_ticker": "漢唐",
+      "best_pct": 0.78,
+      "worst_ticker": "崇越科",
+      "worst_pct": -1.79,
+      "top_stocks": [
+        {
+          "ticker": "2404.TW",
+          "display_name": "漢唐",
+          "change_pct": 0.78
+        },
+        {
+          "ticker": "6139.TW",
+          "display_name": "亞翔",
+          "change_pct": 0.7
+        },
+        {
+          "ticker": "6271.TW",
+          "display_name": "同欣電",
+          "change_pct": -1.7
+        }
+      ],
+      "buzz_total": 10,
+      "buzz_top": "崇越科"
+    },
+    {
+      "layer_id": "power_devices",
+      "label": "🔋 功率/類比IC/SiC",
+      "cake_layer": 3,
+      "avg_change": -0.66,
+      "avg_vol_ratio": 1.32,
+      "best_ticker": "聯陽",
+      "best_pct": 0.43,
+      "worst_ticker": "富鼎",
+      "worst_pct": -1.42,
+      "top_stocks": [
+        {
+          "ticker": "3014.TW",
+          "display_name": "聯陽",
+          "change_pct": 0.43
+        },
+        {
+          "ticker": "2481.TW",
+          "display_name": "強茂",
+          "change_pct": -0.23
+        },
+        {
+          "ticker": "6488.TWO",
+          "display_name": "環球晶",
+          "change_pct": -0.75
+        }
+      ],
+      "buzz_total": 13,
+      "buzz_top": "強茂"
+    },
+    {
+      "layer_id": "power_thermal",
+      "label": "⚡ 電源/氣冷",
+      "cake_layer": 3,
+      "avg_change": -1.06,
+      "avg_vol_ratio": 1.21,
+      "best_ticker": "台達電",
+      "best_pct": 1.45,
+      "worst_ticker": "奇鋐",
+      "worst_pct": -2.91,
+      "top_stocks": [
+        {
+          "ticker": "2308.TW",
+          "display_name": "台達電",
+          "change_pct": 1.45
+        },
+        {
+          "ticker": "2421.TW",
+          "display_name": "建準",
+          "change_pct": -0.82
+        },
+        {
+          "ticker": "2301.TW",
+          "display_name": "光寶科",
+          "change_pct": -1.17
+        }
+      ],
+      "buzz_total": 4,
+      "buzz_top": "光寶科"
     },
     {
       "layer_id": "networking",
       "label": "🔌 網路/交換機",
       "cake_layer": 3,
-      "avg_change": 5.75,
-      "avg_vol_ratio": 1.27,
-      "best_ticker": "啟碁",
-      "best_pct": 9.89,
+      "avg_change": -1.09,
+      "avg_vol_ratio": 1.43,
+      "best_ticker": "智邦",
+      "best_pct": 0.55,
       "worst_ticker": "友訊",
-      "worst_pct": 2.16,
+      "worst_pct": -2.9,
       "top_stocks": [
-        {
-          "ticker": "6285.TW",
-          "display_name": "啟碁",
-          "change_pct": 9.89
-        },
         {
           "ticker": "2345.TW",
           "display_name": "智邦",
-          "change_pct": 7.65
+          "change_pct": 0.55
+        },
+        {
+          "ticker": "3380.TW",
+          "display_name": "明泰",
+          "change_pct": -0.54
         },
         {
           "ticker": "4977.TW",
           "display_name": "眾達-KY",
-          "change_pct": 6.67
+          "change_pct": -1.17
         }
       ],
-      "buzz_total": 22,
+      "buzz_total": 21,
       "buzz_top": "友訊"
     },
     {
       "layer_id": "adv_packaging",
       "label": "📦 先進封裝",
       "cake_layer": 2,
-      "avg_change": 5.69,
-      "avg_vol_ratio": 0.89,
+      "avg_change": -2.11,
+      "avg_vol_ratio": 2.65,
       "best_ticker": "京元電子",
-      "best_pct": 9.9,
+      "best_pct": -0.58,
       "worst_ticker": "華泰",
-      "worst_pct": 2.3,
+      "worst_pct": -3.64,
       "top_stocks": [
         {
           "ticker": "2449.TW",
           "display_name": "京元電子",
-          "change_pct": 9.9
+          "change_pct": -0.58
         },
         {
           "ticker": "3711.TW",
           "display_name": "日月光投控",
-          "change_pct": 8.54
+          "change_pct": -1.5
         },
         {
-          "ticker": "8150.TW",
-          "display_name": "南茂",
-          "change_pct": 4.97
+          "ticker": "2369.TW",
+          "display_name": "菱生精密",
+          "change_pct": -1.94
         }
       ],
-      "buzz_total": 19,
-      "buzz_top": "南茂"
+      "buzz_total": 13,
+      "buzz_top": "日月光投控"
+    },
+    {
+      "layer_id": "passive_components",
+      "label": "🔩 被動元件",
+      "cake_layer": 3,
+      "avg_change": -2.56,
+      "avg_vol_ratio": 1.35,
+      "best_ticker": "國巨",
+      "best_pct": -1.28,
+      "worst_ticker": "華新科",
+      "worst_pct": -6.24,
+      "top_stocks": [
+        {
+          "ticker": "2327.TW",
+          "display_name": "國巨",
+          "change_pct": -1.28
+        },
+        {
+          "ticker": "6112.TW",
+          "display_name": "聚鼎",
+          "change_pct": -1.38
+        },
+        {
+          "ticker": "2375.TW",
+          "display_name": "智寶",
+          "change_pct": -1.7
+        }
+      ],
+      "buzz_total": 11,
+      "buzz_top": "聚鼎"
     },
     {
       "layer_id": "memory",
       "label": "💾 記憶體/HBM",
       "cake_layer": 2,
-      "avg_change": 5.52,
-      "avg_vol_ratio": 1.25,
-      "best_ticker": "華邦電",
-      "best_pct": 9.76,
-      "worst_ticker": "祥碩",
-      "worst_pct": 0.43,
+      "avg_change": -4.85,
+      "avg_vol_ratio": 1.69,
+      "best_ticker": "祥碩",
+      "best_pct": 2.54,
+      "worst_ticker": "華邦電",
+      "worst_pct": -9.78,
       "top_stocks": [
         {
-          "ticker": "2344.TW",
-          "display_name": "華邦電",
-          "change_pct": 9.76
+          "ticker": "5269.TW",
+          "display_name": "祥碩",
+          "change_pct": 2.54
+        },
+        {
+          "ticker": "2337.TW",
+          "display_name": "旺宏",
+          "change_pct": -1.73
         },
         {
           "ticker": "8046.TW",
           "display_name": "南電",
-          "change_pct": 7.16
-        },
-        {
-          "ticker": "2408.TW",
-          "display_name": "南亞科",
-          "change_pct": 5.83
+          "change_pct": -6.31
         }
       ],
-      "buzz_total": 32,
+      "buzz_total": 16,
       "buzz_top": "南電"
-    },
-    {
-      "layer_id": "facility",
-      "label": "🏗️ 廠務工程",
-      "cake_layer": 2,
-      "avg_change": 4.69,
-      "avg_vol_ratio": 1.15,
-      "best_ticker": "同欣電",
-      "best_pct": 7.01,
-      "worst_ticker": "帆宣",
-      "worst_pct": 1.68,
-      "top_stocks": [
-        {
-          "ticker": "6271.TW",
-          "display_name": "同欣電",
-          "change_pct": 7.01
-        },
-        {
-          "ticker": "6139.TW",
-          "display_name": "亞翔",
-          "change_pct": 5.35
-        },
-        {
-          "ticker": "5434.TW",
-          "display_name": "崇越科",
-          "change_pct": 5.01
-        }
-      ],
-      "buzz_total": 9,
-      "buzz_top": "崇越科"
-    },
-    {
-      "layer_id": "heavy_elec",
-      "label": "🏭 重電/電網",
-      "cake_layer": 3,
-      "avg_change": 4.28,
-      "avg_vol_ratio": 1.35,
-      "best_ticker": "華城",
-      "best_pct": 9.98,
-      "worst_ticker": "中興電",
-      "worst_pct": 1.49,
-      "top_stocks": [
-        {
-          "ticker": "1519.TW",
-          "display_name": "華城",
-          "change_pct": 9.98
-        },
-        {
-          "ticker": "2371.TW",
-          "display_name": "大同",
-          "change_pct": 3.97
-        },
-        {
-          "ticker": "1514.TW",
-          "display_name": "亞力",
-          "change_pct": 3.79
-        }
-      ],
-      "buzz_total": 29,
-      "buzz_top": "華城"
-    },
-    {
-      "layer_id": "optical",
-      "label": "💡 高速光模組",
-      "cake_layer": 3,
-      "avg_change": 3.89,
-      "avg_vol_ratio": 0.89,
-      "best_ticker": "聯鈞",
-      "best_pct": 8.1,
-      "worst_ticker": "台灣精銳",
-      "worst_pct": 1.13,
-      "top_stocks": [
-        {
-          "ticker": "3450.TW",
-          "display_name": "聯鈞",
-          "change_pct": 8.1
-        },
-        {
-          "ticker": "3030.TW",
-          "display_name": "科佳",
-          "change_pct": 5.99
-        },
-        {
-          "ticker": "2393.TW",
-          "display_name": "億光",
-          "change_pct": 2.6
-        }
-      ],
-      "buzz_total": 28,
-      "buzz_top": "億光"
-    },
-    {
-      "layer_id": "power_devices",
-      "label": "🔋 功率/類比IC/SiC",
-      "cake_layer": 3,
-      "avg_change": 3.58,
-      "avg_vol_ratio": 0.99,
-      "best_ticker": "漢磊",
-      "best_pct": 4.48,
-      "worst_ticker": "聯陽",
-      "worst_pct": 1.74,
-      "top_stocks": [
-        {
-          "ticker": "3707.TWO",
-          "display_name": "漢磊",
-          "change_pct": 4.48
-        },
-        {
-          "ticker": "2481.TW",
-          "display_name": "強茂",
-          "change_pct": 4.43
-        },
-        {
-          "ticker": "6488.TWO",
-          "display_name": "環球晶",
-          "change_pct": 4.1
-        }
-      ],
-      "buzz_total": 14,
-      "buzz_top": "富鼎"
-    },
-    {
-      "layer_id": "aipc",
-      "label": "💻 AIPC/消費電子",
-      "cake_layer": 4,
-      "avg_change": 3.33,
-      "avg_vol_ratio": 1.02,
-      "best_ticker": "技嘉",
-      "best_pct": 7.9,
-      "worst_ticker": "宏碁",
-      "worst_pct": -0.53,
-      "top_stocks": [
-        {
-          "ticker": "2376.TW",
-          "display_name": "技嘉",
-          "change_pct": 7.9
-        },
-        {
-          "ticker": "2377.TW",
-          "display_name": "微星",
-          "change_pct": 4.17
-        },
-        {
-          "ticker": "2357.TW",
-          "display_name": "華碩",
-          "change_pct": 2.99
-        }
-      ],
-      "buzz_total": 57,
-      "buzz_top": "微星"
-    },
-    {
-      "layer_id": "satellite",
-      "label": "🛰️ 衛星通訊",
-      "cake_layer": 4,
-      "avg_change": 2.96,
-      "avg_vol_ratio": 1.39,
-      "best_ticker": "台揚",
-      "best_pct": 9.74,
-      "worst_ticker": "台灣大",
-      "worst_pct": -1.93,
-      "top_stocks": [
-        {
-          "ticker": "2314.TW",
-          "display_name": "台揚",
-          "change_pct": 9.74
-        },
-        {
-          "ticker": "3596.TW",
-          "display_name": "智易",
-          "change_pct": 5.15
-        },
-        {
-          "ticker": "3062.TW",
-          "display_name": "建漢",
-          "change_pct": 3.3
-        }
-      ],
-      "buzz_total": 10,
-      "buzz_top": "建漢"
-    },
-    {
-      "layer_id": "chip_foundry",
-      "label": "🏭 晶片/代工",
-      "cake_layer": 1,
-      "avg_change": 2.92,
-      "avg_vol_ratio": 1.3,
-      "best_ticker": "創意",
-      "best_pct": 4.39,
-      "worst_ticker": "世芯",
-      "worst_pct": -0.33,
-      "top_stocks": [
-        {
-          "ticker": "3443.TW",
-          "display_name": "創意",
-          "change_pct": 4.39
-        },
-        {
-          "ticker": "2303.TW",
-          "display_name": "聯電",
-          "change_pct": 4.24
-        },
-        {
-          "ticker": "2330.TW",
-          "display_name": "台積電",
-          "change_pct": 3.47
-        }
-      ],
-      "buzz_total": 27,
-      "buzz_top": "台積電"
-    },
-    {
-      "layer_id": "ai_server",
-      "label": "🖥️ AI伺服器/ODM",
-      "cake_layer": 2,
-      "avg_change": 2.03,
-      "avg_vol_ratio": 1.37,
-      "best_ticker": "緯穎",
-      "best_pct": 3.99,
-      "worst_ticker": "緯創",
-      "worst_pct": 0.7,
-      "top_stocks": [
-        {
-          "ticker": "6669.TW",
-          "display_name": "緯穎",
-          "change_pct": 3.99
-        },
-        {
-          "ticker": "2382.TW",
-          "display_name": "廣達",
-          "change_pct": 2.46
-        },
-        {
-          "ticker": "2317.TW",
-          "display_name": "鴻海",
-          "change_pct": 1.89
-        }
-      ],
-      "buzz_total": 36,
-      "buzz_top": "鴻海"
     }
   ],
   "social_buzz": {
-    "updated_at": "2026-12-17T15:35:28.021565Z",
+    "updated_at": "2026-12-18T15:34:26.227948Z",
     "sources": [
       "news"
     ],
@@ -463,9 +463,9 @@
         "display_name": "台積電",
         "ptt": 0,
         "youtube": 0,
-        "news": 11,
-        "total": 11,
-        "score": 22.0
+        "news": 12,
+        "total": 12,
+        "score": 24.0
       },
       "2454.TW": {
         "display_name": "聯發科",
@@ -479,9 +479,9 @@
         "display_name": "聯電",
         "ptt": 0,
         "youtube": 0,
-        "news": 6,
-        "total": 6,
-        "score": 12.0
+        "news": 2,
+        "total": 2,
+        "score": 4.0
       },
       "3661.TW": {
         "display_name": "世芯",
@@ -503,25 +503,25 @@
         "display_name": "鴻海",
         "ptt": 0,
         "youtube": 0,
-        "news": 23,
-        "total": 23,
-        "score": 46.0
+        "news": 12,
+        "total": 12,
+        "score": 24.0
       },
       "2382.TW": {
         "display_name": "廣達",
         "ptt": 0,
         "youtube": 0,
-        "news": 3,
-        "total": 3,
-        "score": 6.0
+        "news": 0,
+        "total": 0,
+        "score": 0.0
       },
       "6669.TW": {
         "display_name": "緯穎",
         "ptt": 0,
         "youtube": 0,
-        "news": 5,
-        "total": 5,
-        "score": 10.0
+        "news": 3,
+        "total": 3,
+        "score": 6.0
       },
       "2356.TW": {
         "display_name": "英業達",
@@ -535,17 +535,17 @@
         "display_name": "緯創",
         "ptt": 0,
         "youtube": 0,
-        "news": 5,
-        "total": 5,
-        "score": 10.0
+        "news": 4,
+        "total": 4,
+        "score": 8.0
       },
       "2408.TW": {
         "display_name": "南亞科",
         "ptt": 0,
         "youtube": 0,
-        "news": 5,
-        "total": 5,
-        "score": 10.0
+        "news": 2,
+        "total": 2,
+        "score": 4.0
       },
       "2344.TW": {
         "display_name": "華邦電",
@@ -567,9 +567,9 @@
         "display_name": "南電",
         "ptt": 0,
         "youtube": 0,
-        "news": 19,
-        "total": 19,
-        "score": 38.0
+        "news": 6,
+        "total": 6,
+        "score": 12.0
       },
       "5269.TW": {
         "display_name": "祥碩",
@@ -583,25 +583,25 @@
         "display_name": "日月光投控",
         "ptt": 0,
         "youtube": 0,
-        "news": 1,
-        "total": 1,
-        "score": 2.0
+        "news": 6,
+        "total": 6,
+        "score": 12.0
       },
       "8150.TW": {
         "display_name": "南茂",
         "ptt": 0,
         "youtube": 0,
-        "news": 11,
-        "total": 11,
-        "score": 22.0
+        "news": 2,
+        "total": 2,
+        "score": 4.0
       },
       "2449.TW": {
         "display_name": "京元電子",
         "ptt": 0,
         "youtube": 0,
-        "news": 3,
-        "total": 3,
-        "score": 6.0
+        "news": 1,
+        "total": 1,
+        "score": 2.0
       },
       "2329.TW": {
         "display_name": "華泰",
@@ -639,9 +639,9 @@
         "display_name": "帆宣",
         "ptt": 0,
         "youtube": 0,
-        "news": 1,
-        "total": 1,
-        "score": 2.0
+        "news": 0,
+        "total": 0,
+        "score": 0.0
       },
       "5434.TW": {
         "display_name": "崇越科",
@@ -655,9 +655,9 @@
         "display_name": "同欣電",
         "ptt": 0,
         "youtube": 0,
-        "news": 1,
-        "total": 1,
-        "score": 2.0
+        "news": 3,
+        "total": 3,
+        "score": 6.0
       },
       "2308.TW": {
         "display_name": "台達電",
@@ -671,9 +671,9 @@
         "display_name": "光寶科",
         "ptt": 0,
         "youtube": 0,
-        "news": 6,
-        "total": 6,
-        "score": 12.0
+        "news": 3,
+        "total": 3,
+        "score": 6.0
       },
       "3044.TW": {
         "display_name": "健策",
@@ -687,33 +687,33 @@
         "display_name": "奇鋐",
         "ptt": 0,
         "youtube": 0,
-        "news": 3,
-        "total": 3,
-        "score": 6.0
+        "news": 0,
+        "total": 0,
+        "score": 0.0
       },
       "2421.TW": {
         "display_name": "建準",
         "ptt": 0,
         "youtube": 0,
-        "news": 2,
-        "total": 2,
-        "score": 4.0
+        "news": 1,
+        "total": 1,
+        "score": 2.0
       },
       "6230.TW": {
         "display_name": "超眾",
         "ptt": 0,
         "youtube": 0,
-        "news": 5,
-        "total": 5,
-        "score": 10.0
+        "news": 1,
+        "total": 1,
+        "score": 2.0
       },
       "3338.TW": {
         "display_name": "泰碩",
         "ptt": 0,
         "youtube": 0,
-        "news": 2,
-        "total": 2,
-        "score": 4.0
+        "news": 0,
+        "total": 0,
+        "score": 0.0
       },
       "3653.TW": {
         "display_name": "健策精",
@@ -727,9 +727,9 @@
         "display_name": "健鼎",
         "ptt": 0,
         "youtube": 0,
-        "news": 9,
-        "total": 9,
-        "score": 18.0
+        "news": 5,
+        "total": 5,
+        "score": 10.0
       },
       "2059.TW": {
         "display_name": "川湖",
@@ -775,17 +775,17 @@
         "display_name": "友訊",
         "ptt": 0,
         "youtube": 0,
-        "news": 20,
-        "total": 20,
-        "score": 40.0
+        "news": 19,
+        "total": 19,
+        "score": 38.0
       },
       "2393.TW": {
         "display_name": "億光",
         "ptt": 0,
         "youtube": 0,
-        "news": 16,
-        "total": 16,
-        "score": 32.0
+        "news": 2,
+        "total": 2,
+        "score": 4.0
       },
       "3450.TW": {
         "display_name": "聯鈞",
@@ -807,9 +807,9 @@
         "display_name": "精材",
         "ptt": 0,
         "youtube": 0,
-        "news": 0,
-        "total": 0,
-        "score": 0.0
+        "news": 7,
+        "total": 7,
+        "score": 14.0
       },
       "3030.TW": {
         "display_name": "科佳",
@@ -847,25 +847,25 @@
         "display_name": "聚鼎",
         "ptt": 0,
         "youtube": 0,
-        "news": 11,
-        "total": 11,
-        "score": 22.0
+        "news": 7,
+        "total": 7,
+        "score": 14.0
       },
       "2478.TW": {
         "display_name": "大毅",
         "ptt": 0,
         "youtube": 0,
-        "news": 6,
-        "total": 6,
-        "score": 12.0
+        "news": 3,
+        "total": 3,
+        "score": 6.0
       },
       "8261.TW": {
         "display_name": "富鼎",
         "ptt": 0,
         "youtube": 0,
-        "news": 4,
-        "total": 4,
-        "score": 8.0
+        "news": 3,
+        "total": 3,
+        "score": 6.0
       },
       "2481.TW": {
         "display_name": "強茂",
@@ -903,9 +903,9 @@
         "display_name": "華城",
         "ptt": 0,
         "youtube": 0,
-        "news": 19,
-        "total": 19,
-        "score": 38.0
+        "news": 9,
+        "total": 9,
+        "score": 18.0
       },
       "1513.TW": {
         "display_name": "中興電",
@@ -927,25 +927,25 @@
         "display_name": "亞力",
         "ptt": 0,
         "youtube": 0,
-        "news": 5,
-        "total": 5,
-        "score": 10.0
+        "news": 1,
+        "total": 1,
+        "score": 2.0
       },
       "2371.TW": {
         "display_name": "大同",
         "ptt": 0,
         "youtube": 0,
-        "news": 1,
-        "total": 1,
-        "score": 2.0
+        "news": 12,
+        "total": 12,
+        "score": 24.0
       },
       "2049.TW": {
         "display_name": "上銀",
         "ptt": 0,
         "youtube": 0,
-        "news": 0,
-        "total": 0,
-        "score": 0.0
+        "news": 4,
+        "total": 4,
+        "score": 8.0
       },
       "2395.TW": {
         "display_name": "研華",
@@ -975,9 +975,9 @@
         "display_name": "直得",
         "ptt": 0,
         "youtube": 0,
-        "news": 7,
-        "total": 7,
-        "score": 14.0
+        "news": 8,
+        "total": 8,
+        "score": 16.0
       },
       "2357.TW": {
         "display_name": "華碩",
@@ -991,9 +991,9 @@
         "display_name": "宏碁",
         "ptt": 0,
         "youtube": 0,
-        "news": 5,
-        "total": 5,
-        "score": 10.0
+        "news": 1,
+        "total": 1,
+        "score": 2.0
       },
       "2376.TW": {
         "display_name": "技嘉",
@@ -1007,17 +1007,17 @@
         "display_name": "微星",
         "ptt": 0,
         "youtube": 0,
-        "news": 40,
-        "total": 40,
-        "score": 80.0
+        "news": 24,
+        "total": 24,
+        "score": 48.0
       },
       "4938.TW": {
         "display_name": "和碩",
         "ptt": 0,
         "youtube": 0,
-        "news": 1,
-        "total": 1,
-        "score": 2.0
+        "news": 0,
+        "total": 0,
+        "score": 0.0
       },
       "2314.TW": {
         "display_name": "台揚",
@@ -1047,9 +1047,9 @@
         "display_name": "台灣大",
         "ptt": 0,
         "youtube": 0,
-        "news": 3,
-        "total": 3,
-        "score": 6.0
+        "news": 1,
+        "total": 1,
+        "score": 2.0
       },
       "2412.TW": {
         "display_name": "中華電",
@@ -1062,92 +1062,92 @@
     },
     "by_layer": {
       "chip_foundry": {
-        "total": 27,
-        "score": 54.0,
+        "total": 24,
+        "score": 48.0,
         "top_ticker": "台積電",
-        "top_score": 22.0
+        "top_score": 24.0
       },
       "ai_server": {
-        "total": 36,
-        "score": 72.0,
-        "top_ticker": "鴻海",
-        "top_score": 46.0
-      },
-      "memory": {
-        "total": 32,
-        "score": 64.0,
-        "top_ticker": "南電",
-        "top_score": 38.0
-      },
-      "adv_packaging": {
         "total": 19,
         "score": 38.0,
-        "top_ticker": "南茂",
-        "top_score": 22.0
+        "top_ticker": "鴻海",
+        "top_score": 24.0
+      },
+      "memory": {
+        "total": 16,
+        "score": 32.0,
+        "top_ticker": "南電",
+        "top_score": 12.0
+      },
+      "adv_packaging": {
+        "total": 13,
+        "score": 26.0,
+        "top_ticker": "日月光投控",
+        "top_score": 12.0
       },
       "facility": {
-        "total": 9,
-        "score": 18.0,
+        "total": 10,
+        "score": 20.0,
         "top_ticker": "崇越科",
         "top_score": 8.0
       },
       "power_thermal": {
-        "total": 11,
-        "score": 22.0,
+        "total": 4,
+        "score": 8.0,
         "top_ticker": "光寶科",
-        "top_score": 12.0
+        "top_score": 6.0
       },
       "liquid_cooling": {
-        "total": 19,
-        "score": 38.0,
+        "total": 9,
+        "score": 18.0,
         "top_ticker": "健鼎",
-        "top_score": 18.0
+        "top_score": 10.0
       },
       "networking": {
-        "total": 22,
-        "score": 44.0,
+        "total": 21,
+        "score": 42.0,
         "top_ticker": "友訊",
-        "top_score": 40.0
+        "top_score": 38.0
       },
       "optical": {
-        "total": 28,
-        "score": 56.0,
-        "top_ticker": "億光",
-        "top_score": 32.0
+        "total": 21,
+        "score": 42.0,
+        "top_ticker": "台灣精銳",
+        "top_score": 18.0
       },
       "passive_components": {
-        "total": 18,
-        "score": 36.0,
+        "total": 11,
+        "score": 22.0,
         "top_ticker": "聚鼎",
-        "top_score": 22.0
+        "top_score": 14.0
       },
       "power_devices": {
-        "total": 14,
-        "score": 28.0,
-        "top_ticker": "富鼎",
+        "total": 13,
+        "score": 26.0,
+        "top_ticker": "強茂",
         "top_score": 8.0
       },
       "heavy_elec": {
-        "total": 29,
-        "score": 58.0,
-        "top_ticker": "華城",
-        "top_score": 38.0
+        "total": 26,
+        "score": 52.0,
+        "top_ticker": "大同",
+        "top_score": 24.0
       },
       "robotics": {
-        "total": 9,
-        "score": 18.0,
+        "total": 14,
+        "score": 28.0,
         "top_ticker": "直得",
-        "top_score": 14.0
+        "top_score": 16.0
       },
       "aipc": {
-        "total": 57,
-        "score": 114.0,
+        "total": 36,
+        "score": 72.0,
         "top_ticker": "微星",
-        "top_score": 80.0
+        "top_score": 48.0
       },
       "satellite": {
-        "total": 10,
-        "score": 20.0,
+        "total": 8,
+        "score": 16.0,
         "top_ticker": "建漢",
         "top_score": 8.0
       }
@@ -1158,52 +1158,59 @@
         "display_name": "微星",
         "ptt": 0,
         "youtube": 0,
-        "news": 40,
-        "total": 40,
-        "score": 80.0
-      },
-      {
-        "ticker": "2317.TW",
-        "display_name": "鴻海",
-        "ptt": 0,
-        "youtube": 0,
-        "news": 23,
-        "total": 23,
-        "score": 46.0
+        "news": 24,
+        "total": 24,
+        "score": 48.0
       },
       {
         "ticker": "2332.TW",
         "display_name": "友訊",
         "ptt": 0,
         "youtube": 0,
-        "news": 20,
-        "total": 20,
-        "score": 40.0
-      },
-      {
-        "ticker": "8046.TW",
-        "display_name": "南電",
-        "ptt": 0,
-        "youtube": 0,
         "news": 19,
         "total": 19,
         "score": 38.0
       },
       {
-        "ticker": "1519.TW",
-        "display_name": "華城",
+        "ticker": "2330.TW",
+        "display_name": "台積電",
         "ptt": 0,
         "youtube": 0,
-        "news": 19,
-        "total": 19,
-        "score": 38.0
+        "news": 12,
+        "total": 12,
+        "score": 24.0
+      },
+      {
+        "ticker": "2317.TW",
+        "display_name": "鴻海",
+        "ptt": 0,
+        "youtube": 0,
+        "news": 12,
+        "total": 12,
+        "score": 24.0
+      },
+      {
+        "ticker": "2371.TW",
+        "display_name": "大同",
+        "ptt": 0,
+        "youtube": 0,
+        "news": 12,
+        "total": 12,
+        "score": 24.0
       }
     ]
   },
   "data_quality": {
-    "status": "ok",
-    "checked_at": "2026-12-17T15:35:18.339313Z",
-    "summary": "All checks passed",
-    "issues": []
+    "status": "warning",
+    "checked_at": "2026-12-18T15:34:18.379408Z",
+    "summary": "1 warning(s), 0 errors",
+    "issues": [
+      {
+        "level": "warning",
+        "check": "missing_tickers",
+        "ticker": null,
+        "detail": "1 ticker(s) missing from fetch: 6196.TW"
+      }
+    ]
   }
 }
