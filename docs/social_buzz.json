@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-30T06:59:50.858773Z",
+  "updated_at": "2026-12-31T07:04:04.734569Z",
   "sources": [
     "youtube",
     "news"
@@ -17,33 +17,33 @@
       "display_name": "聯發科",
       "ptt": 0,
       "youtube": 50,
-      "news": 2,
-      "total": 52,
-      "score": 154.0
+      "news": 1,
+      "total": 51,
+      "score": 152.0
     },
     "2303.TW": {
       "display_name": "聯電",
       "ptt": 0,
-      "youtube": 47,
-      "news": 2,
-      "total": 49,
-      "score": 145.0
+      "youtube": 36,
+      "news": 6,
+      "total": 42,
+      "score": 120.0
     },
     "3661.TW": {
       "display_name": "世芯",
       "ptt": 0,
       "youtube": 33,
-      "news": 17,
-      "total": 50,
-      "score": 133.0
+      "news": 14,
+      "total": 47,
+      "score": 127.0
     },
     "3443.TW": {
       "display_name": "創意",
       "ptt": 0,
-      "youtube": 50,
+      "youtube": 42,
       "news": 1,
-      "total": 51,
-      "score": 152.0
+      "total": 43,
+      "score": 128.0
     },
     "2317.TW": {
       "display_name": "鴻海",
@@ -57,17 +57,17 @@
       "display_name": "廣達",
       "ptt": 0,
       "youtube": 50,
-      "news": 2,
-      "total": 52,
-      "score": 154.0
+      "news": 8,
+      "total": 58,
+      "score": 166.0
     },
     "6669.TW": {
       "display_name": "緯穎",
       "ptt": 0,
-      "youtube": 19,
+      "youtube": 26,
       "news": 3,
-      "total": 22,
-      "score": 63.0
+      "total": 29,
+      "score": 84.0
     },
     "2356.TW": {
       "display_name": "英業達",
@@ -80,10 +80,10 @@
     "3231.TW": {
       "display_name": "緯創",
       "ptt": 0,
-      "youtube": 31,
-      "news": 4,
-      "total": 35,
-      "score": 101.0
+      "youtube": 40,
+      "news": 1,
+      "total": 41,
+      "score": 122.0
     },
     "2408.TW": {
       "display_name": "南亞科",
@@ -96,18 +96,18 @@
     "2344.TW": {
       "display_name": "華邦電",
       "ptt": 0,
-      "youtube": 40,
+      "youtube": 46,
       "news": 5,
-      "total": 45,
-      "score": 130.0
+      "total": 51,
+      "score": 148.0
     },
     "2337.TW": {
       "display_name": "旺宏",
       "ptt": 0,
-      "youtube": 17,
+      "youtube": 11,
       "news": 1,
-      "total": 18,
-      "score": 53.0
+      "total": 12,
+      "score": 35.0
     },
     "8046.TW": {
       "display_name": "南電",
@@ -121,25 +121,25 @@
       "display_name": "祥碩",
       "ptt": 0,
       "youtube": 2,
-      "news": 4,
-      "total": 6,
-      "score": 14.0
+      "news": 2,
+      "total": 4,
+      "score": 10.0
     },
     "3711.TW": {
       "display_name": "日月光投控",
       "ptt": 0,
-      "youtube": 9,
+      "youtube": 6,
       "news": 1,
-      "total": 10,
-      "score": 29.0
+      "total": 7,
+      "score": 20.0
     },
     "8150.TW": {
       "display_name": "南茂",
       "ptt": 0,
-      "youtube": 19,
-      "news": 1,
-      "total": 20,
-      "score": 59.0
+      "youtube": 10,
+      "news": 0,
+      "total": 10,
+      "score": 30.0
     },
     "2449.TW": {
       "display_name": "京元電子",
@@ -152,58 +152,58 @@
     "2329.TW": {
       "display_name": "華泰",
       "ptt": 0,
-      "youtube": 3,
+      "youtube": 2,
       "news": 2,
-      "total": 5,
-      "score": 13.0
+      "total": 4,
+      "score": 10.0
     },
     "2369.TW": {
       "display_name": "菱生精密",
       "ptt": 0,
-      "youtube": 1,
+      "youtube": 0,
       "news": 2,
-      "total": 3,
-      "score": 7.0
+      "total": 2,
+      "score": 4.0
     },
     "2404.TW": {
       "display_name": "漢唐",
       "ptt": 0,
-      "youtube": 14,
+      "youtube": 11,
       "news": 0,
-      "total": 14,
-      "score": 42.0
+      "total": 11,
+      "score": 33.0
     },
     "6139.TW": {
       "display_name": "亞翔",
       "ptt": 0,
-      "youtube": 4,
-      "news": 10,
-      "total": 14,
-      "score": 32.0
+      "youtube": 7,
+      "news": 3,
+      "total": 10,
+      "score": 27.0
     },
     "6196.TW": {
       "display_name": "帆宣",
       "ptt": 0,
-      "youtube": 5,
+      "youtube": 2,
       "news": 0,
-      "total": 5,
-      "score": 15.0
+      "total": 2,
+      "score": 6.0
     },
     "5434.TW": {
       "display_name": "崇越科",
       "ptt": 0,
-      "youtube": 2,
-      "news": 4,
+      "youtube": 6,
+      "news": 0,
       "total": 6,
-      "score": 14.0
+      "score": 18.0
     },
     "6271.TW": {
       "display_name": "同欣電",
       "ptt": 0,
-      "youtube": 29,
+      "youtube": 24,
       "news": 1,
-      "total": 30,
-      "score": 89.0
+      "total": 25,
+      "score": 74.0
     },
     "2308.TW": {
       "display_name": "台達電",
@@ -216,26 +216,26 @@
     "2301.TW": {
       "display_name": "光寶科",
       "ptt": 0,
-      "youtube": 50,
-      "news": 7,
-      "total": 57,
-      "score": 164.0
+      "youtube": 45,
+      "news": 2,
+      "total": 47,
+      "score": 139.0
     },
     "3044.TW": {
       "display_name": "健策",
       "ptt": 0,
-      "youtube": 25,
+      "youtube": 17,
       "news": 0,
-      "total": 25,
-      "score": 75.0
+      "total": 17,
+      "score": 51.0
     },
     "3017.TW": {
       "display_name": "奇鋐",
       "ptt": 0,
-      "youtube": 29,
+      "youtube": 15,
       "news": 0,
-      "total": 29,
-      "score": 87.0
+      "total": 15,
+      "score": 45.0
     },
     "2421.TW": {
       "display_name": "建準",
@@ -248,10 +248,10 @@
     "6230.TW": {
       "display_name": "超眾",
       "ptt": 0,
-      "youtube": 35,
+      "youtube": 24,
       "news": 1,
-      "total": 36,
-      "score": 107.0
+      "total": 25,
+      "score": 74.0
     },
     "3338.TW": {
       "display_name": "泰碩",
@@ -264,66 +264,66 @@
     "3653.TW": {
       "display_name": "健策精",
       "ptt": 0,
-      "youtube": 5,
+      "youtube": 4,
       "news": 3,
-      "total": 8,
-      "score": 21.0
+      "total": 7,
+      "score": 18.0
     },
     "3043.TW": {
       "display_name": "健鼎",
       "ptt": 0,
-      "youtube": 3,
+      "youtube": 7,
       "news": 5,
-      "total": 8,
-      "score": 19.0
+      "total": 12,
+      "score": 31.0
     },
     "2059.TW": {
       "display_name": "川湖",
       "ptt": 0,
-      "youtube": 28,
+      "youtube": 14,
       "news": 0,
-      "total": 28,
-      "score": 84.0
+      "total": 14,
+      "score": 42.0
     },
     "2345.TW": {
       "display_name": "智邦",
       "ptt": 0,
-      "youtube": 0,
+      "youtube": 27,
       "news": 1,
-      "total": 1,
-      "score": 2.0
+      "total": 28,
+      "score": 83.0
     },
     "6285.TW": {
       "display_name": "啟碁",
       "ptt": 0,
-      "youtube": 0,
+      "youtube": 30,
       "news": 0,
-      "total": 0,
-      "score": 0.0
+      "total": 30,
+      "score": 90.0
     },
     "4977.TW": {
       "display_name": "眾達-KY",
       "ptt": 0,
-      "youtube": 8,
+      "youtube": 6,
       "news": 1,
-      "total": 9,
-      "score": 26.0
+      "total": 7,
+      "score": 20.0
     },
     "3380.TW": {
       "display_name": "明泰",
       "ptt": 0,
-      "youtube": 0,
+      "youtube": 16,
       "news": 0,
-      "total": 0,
-      "score": 0.0
+      "total": 16,
+      "score": 48.0
     },
     "2332.TW": {
       "display_name": "友訊",
       "ptt": 0,
-      "youtube": 26,
-      "news": 17,
+      "youtube": 27,
+      "news": 16,
       "total": 43,
-      "score": 112.0
+      "score": 113.0
     },
     "2393.TW": {
       "display_name": "億光",
@@ -336,130 +336,130 @@
     "3450.TW": {
       "display_name": "聯鈞",
       "ptt": 0,
-      "youtube": 13,
+      "youtube": 16,
       "news": 0,
-      "total": 13,
-      "score": 39.0
+      "total": 16,
+      "score": 48.0
     },
     "6177.TW": {
       "display_name": "台灣精銳",
       "ptt": 0,
-      "youtube": 1,
+      "youtube": 2,
       "news": 9,
-      "total": 10,
-      "score": 21.0
+      "total": 11,
+      "score": 24.0
     },
     "6243.TW": {
       "display_name": "精材",
-      "ptt": 0,
-      "youtube": 19,
-      "news": 0,
-      "total": 19,
-      "score": 57.0
-    },
-    "3030.TW": {
-      "display_name": "科佳",
-      "ptt": 0,
-      "youtube": 29,
-      "news": 4,
-      "total": 33,
-      "score": 95.0
-    },
-    "2327.TW": {
-      "display_name": "國巨",
-      "ptt": 0,
-      "youtube": 36,
-      "news": 0,
-      "total": 36,
-      "score": 108.0
-    },
-    "2492.TW": {
-      "display_name": "華新科",
       "ptt": 0,
       "youtube": 14,
       "news": 0,
       "total": 14,
       "score": 42.0
     },
+    "3030.TW": {
+      "display_name": "科佳",
+      "ptt": 0,
+      "youtube": 27,
+      "news": 4,
+      "total": 31,
+      "score": 89.0
+    },
+    "2327.TW": {
+      "display_name": "國巨",
+      "ptt": 0,
+      "youtube": 33,
+      "news": 0,
+      "total": 33,
+      "score": 99.0
+    },
+    "2492.TW": {
+      "display_name": "華新科",
+      "ptt": 0,
+      "youtube": 8,
+      "news": 0,
+      "total": 8,
+      "score": 24.0
+    },
     "2375.TW": {
       "display_name": "智寶",
       "ptt": 0,
-      "youtube": 22,
+      "youtube": 21,
       "news": 1,
-      "total": 23,
-      "score": 68.0
+      "total": 22,
+      "score": 65.0
     },
     "6112.TW": {
       "display_name": "聚鼎",
       "ptt": 0,
-      "youtube": 1,
-      "news": 5,
-      "total": 6,
-      "score": 13.0
+      "youtube": 2,
+      "news": 10,
+      "total": 12,
+      "score": 26.0
     },
     "2478.TW": {
       "display_name": "大毅",
       "ptt": 0,
-      "youtube": 16,
-      "news": 2,
-      "total": 18,
-      "score": 52.0
+      "youtube": 0,
+      "news": 3,
+      "total": 3,
+      "score": 6.0
     },
     "8261.TW": {
       "display_name": "富鼎",
       "ptt": 0,
-      "youtube": 9,
-      "news": 8,
-      "total": 17,
-      "score": 43.0
+      "youtube": 8,
+      "news": 12,
+      "total": 20,
+      "score": 48.0
     },
     "2481.TW": {
       "display_name": "強茂",
       "ptt": 0,
-      "youtube": 21,
-      "news": 2,
-      "total": 23,
-      "score": 67.0
+      "youtube": 14,
+      "news": 0,
+      "total": 14,
+      "score": 42.0
     },
     "6488.TWO": {
       "display_name": "環球晶",
       "ptt": 0,
-      "youtube": 50,
+      "youtube": 0,
       "news": 2,
-      "total": 52,
-      "score": 154.0
+      "total": 2,
+      "score": 4.0
     },
     "3707.TWO": {
       "display_name": "漢磊",
       "ptt": 0,
-      "youtube": 8,
-      "news": 1,
-      "total": 9,
-      "score": 26.0
+      "youtube": 6,
+      "news": 0,
+      "total": 6,
+      "score": 18.0
     },
     "3014.TW": {
       "display_name": "聯陽",
       "ptt": 0,
-      "youtube": 0,
-      "news": 10,
-      "total": 10,
-      "score": 20.0
+      "youtube": 25,
+      "news": 5,
+      "total": 30,
+      "score": 85.0
     },
     "1519.TW": {
       "display_name": "華城",
       "ptt": 0,
       "youtube": 0,
-      "news": 9,
-      "total": 9,
-      "score": 18.0
+      "news": 19,
+      "total": 19,
+      "score": 38.0
     },
     "1513.TW": {
       "display_name": "中興電",
       "ptt": 0,
-      "youtube": 5,
+      "youtube": 0,
       "news": 0,
-      "total": 5,
-      "score": 15.0
+      "total": 0,
+      "score": 0.0
     },
     "1503.TW": {
       "display_name": "士電",
@@ -472,17 +472,17 @@
     "1514.TW": {
       "display_name": "亞力",
       "ptt": 0,
-      "youtube": 39,
+      "youtube": 0,
       "news": 1,
-      "total": 40,
-      "score": 119.0
+      "total": 1,
+      "score": 2.0
     },
     "2371.TW": {
       "display_name": "大同",
       "ptt": 0,
-      "youtube": 0,
-      "news": 9,
-      "total": 9,
+      "youtube": 4,
+      "news": 3,
+      "total": 7,
       "score": 18.0
     },
     "2049.TW": {
@@ -496,58 +496,58 @@
     "2395.TW": {
       "display_name": "研華",
       "ptt": 0,
-      "youtube": 19,
-      "news": 3,
-      "total": 22,
-      "score": 63.0
+      "youtube": 14,
+      "news": 2,
+      "total": 16,
+      "score": 46.0
     },
     "1504.TW": {
       "display_name": "東元",
       "ptt": 0,
-      "youtube": 0,
-      "news": 0,
-      "total": 0,
-      "score": 0.0
+      "youtube": 3,
+      "news": 1,
+      "total": 4,
+      "score": 11.0
     },
     "2453.TW": {
       "display_name": "盟立",
       "ptt": 0,
-      "youtube": 0,
+      "youtube": 30,
       "news": 0,
-      "total": 0,
-      "score": 0.0
+      "total": 30,
+      "score": 90.0
     },
     "1597.TW": {
       "display_name": "直得",
       "ptt": 0,
-      "youtube": 50,
+      "youtube": 0,
       "news": 1,
-      "total": 51,
-      "score": 152.0
+      "total": 1,
+      "score": 2.0
     },
     "2357.TW": {
       "display_name": "華碩",
       "ptt": 0,
-      "youtube": 0,
+      "youtube": 9,
       "news": 9,
-      "total": 9,
-      "score": 18.0
+      "total": 18,
+      "score": 45.0
     },
     "2353.TW": {
       "display_name": "宏碁",
       "ptt": 0,
-      "youtube": 10,
+      "youtube": 0,
       "news": 1,
-      "total": 11,
-      "score": 32.0
+      "total": 1,
+      "score": 2.0
     },
     "2376.TW": {
       "display_name": "技嘉",
       "ptt": 0,
-      "youtube": 16,
+      "youtube": 0,
       "news": 2,
-      "total": 18,
-      "score": 52.0
+      "total": 2,
+      "score": 4.0
     },
     "2377.TW": {
       "display_name": "微星",
@@ -576,10 +576,10 @@
     "3596.TW": {
       "display_name": "智易",
       "ptt": 0,
-      "youtube": 18,
+      "youtube": 0,
       "news": 1,
-      "total": 19,
-      "score": 56.0
+      "total": 1,
+      "score": 2.0
     },
     "3062.TW": {
       "display_name": "建漢",
@@ -592,110 +592,110 @@
     "3045.TW": {
       "display_name": "台灣大",
       "ptt": 0,
-      "youtube": 0,
-      "news": 12,
-      "total": 12,
-      "score": 24.0
+      "youtube": 50,
+      "news": 1,
+      "total": 51,
+      "score": 152.0
     },
     "2412.TW": {
       "display_name": "中華電",
       "ptt": 0,
-      "youtube": 40,
+      "youtube": 0,
       "news": 2,
-      "total": 42,
-      "score": 124.0
+      "total": 2,
+      "score": 4.0
     }
   },
   "by_layer": {
     "chip_foundry": {
-      "total": 259,
-      "score": 748.0,
+      "total": 240,
+      "score": 691.0,
       "top_ticker": "台積電",
       "top_score": 164.0
     },
     "ai_server": {
-      "total": 175,
-      "score": 507.0,
+      "total": 194,
+      "score": 561.0,
       "top_ticker": "鴻海",
       "top_score": 168.0
     },
     "memory": {
-      "total": 177,
-      "score": 513.0,
+      "total": 175,
+      "score": 509.0,
       "top_ticker": "南電",
       "top_score": 162.0
     },
     "adv_packaging": {
-      "total": 44,
-      "score": 125.0,
+      "total": 29,
+      "score": 81.0,
       "top_ticker": "南茂",
-      "top_score": 59.0
+      "top_score": 30.0
     },
     "facility": {
-      "total": 69,
-      "score": 192.0,
+      "total": 54,
+      "score": 158.0,
       "top_ticker": "同欣電",
-      "top_score": 89.0
+      "top_score": 74.0
     },
     "power_thermal": {
-      "total": 212,
-      "score": 628.0,
-      "top_ticker": "光寶科",
-      "top_score": 164.0
+      "total": 180,
+      "score": 537.0,
+      "top_ticker": "建準",
+      "top_score": 152.0
     },
     "liquid_cooling": {
-      "total": 130,
-      "score": 381.0,
+      "total": 108,
+      "score": 315.0,
       "top_ticker": "泰碩",
       "top_score": 150.0
     },
     "networking": {
-      "total": 53,
-      "score": 140.0,
+      "total": 124,
+      "score": 354.0,
       "top_ticker": "友訊",
-      "top_score": 112.0
+      "top_score": 113.0
     },
     "optical": {
-      "total": 125,
-      "score": 362.0,
+      "total": 122,
+      "score": 353.0,
       "top_ticker": "億光",
       "top_score": 150.0
     },
     "passive_components": {
-      "total": 97,
-      "score": 283.0,
+      "total": 78,
+      "score": 220.0,
       "top_ticker": "國巨",
-      "top_score": 108.0
+      "top_score": 99.0
     },
     "power_devices": {
-      "total": 111,
-      "score": 310.0,
-      "top_ticker": "環球晶",
-      "top_score": 154.0
+      "total": 72,
+      "score": 197.0,
+      "top_ticker": "聯陽",
+      "top_score": 85.0
     },
     "heavy_elec": {
-      "total": 63,
-      "score": 170.0,
-      "top_ticker": "亞力",
-      "top_score": 119.0
+      "total": 27,
+      "score": 58.0,
+      "top_ticker": "華城",
+      "top_score": 38.0
     },
     "robotics": {
-      "total": 123,
-      "score": 365.0,
-      "top_ticker": "直得",
-      "top_score": 152.0
+      "total": 101,
+      "score": 299.0,
+      "top_ticker": "上銀",
+      "top_score": 150.0
     },
     "aipc": {
-      "total": 44,
-      "score": 114.0,
-      "top_ticker": "技嘉",
-      "top_score": 52.0
+      "total": 27,
+      "score": 63.0,
+      "top_ticker": "華碩",
+      "top_score": 45.0
     },
     "satellite": {
-      "total": 127,
-      "score": 362.0,
-      "top_ticker": "台揚",
-      "top_score": 150.0
+      "total": 108,
+      "score": 316.0,
+      "top_ticker": "台灣大",
+      "top_score": 152.0
     }
   },
   "top5": [
@@ -709,17 +709,17 @@
       "score": 168.0
     },
     {
-      "ticker": "2330.TW",
-      "display_name": "台積電",
+      "ticker": "2382.TW",
+      "display_name": "廣達",
       "ptt": 0,
       "youtube": 50,
-      "news": 7,
-      "total": 57,
-      "score": 164.0
+      "news": 8,
+      "total": 58,
+      "score": 166.0
     },
     {
-      "ticker": "2301.TW",
-      "display_name": "光寶科",
+      "ticker": "2330.TW",
+      "display_name": "台積電",
       "ptt": 0,
       "youtube": 50,
       "news": 7,
@@ -736,8 +736,8 @@
       "score": 162.0
     },
     {
-      "ticker": "2454.TW",
-      "display_name": "聯發科",
+      "ticker": "2408.TW",
+      "display_name": "南亞科",
       "ptt": 0,
       "youtube": 50,
       "news": 2,
